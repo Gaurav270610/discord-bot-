@@ -19,4 +19,4 @@ client.on(Events.MessageCreate, (message) => {
   }
 });
 
-client.login('MTU3Njk4NjQ4OTEzMTIzNzQzOA.Gyg8mk.yfdCu38xmIMbBDA9HZ13DskWmkfpGgCbgUxGGA');
+client.login('process.env.BOT_TOKEN');
